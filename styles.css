@@ -1,10 +1,17 @@
 body {
-  background-color: #3D4B78;
+  /*background: linear-gradient(135deg, #3D4B78, #2B385A);*/
+  background-color: #2b385a;
   color: white;
 }
 
 .heading {
     text-align: center;
+}
+
+.challenge-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
 }
 
 /* 
