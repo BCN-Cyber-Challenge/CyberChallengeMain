@@ -1,7 +1,15 @@
 body {
-  
+  background-color: #3D4B78;
+  color: white;
 }
 
-h1 {
-  
+.heading {
+    text-align: center;
 }
+
+/* 
+Dark Navy: #2B385A
+Lighter Navy: #3D4B78
+Light Blue: #73B7F1
+White: #ffffff
+*/
