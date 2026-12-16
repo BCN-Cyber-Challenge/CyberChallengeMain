@@ -1,6 +1,13 @@
+:root {
+    --primary-color: #2B385A;
+    --secondary-color: #3D4B78;
+    --contrast-color: #73B7F1;
+    --white: #ffffff;
+}
+
 body {
   /*background: linear-gradient(135deg, #3D4B78, #2B385A);*/
-  background-color: #2b385a;
+  background-color: var(--primary-color);
   color: white;
 }
 
@@ -12,6 +19,13 @@ body {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr 1fr;
+}
+
+.challenge {
+    background-color: var(--secondary-color);
+    border-radius: 8px;
+    text-align: center;
+    padding: 2em
 }
 
 /* 
