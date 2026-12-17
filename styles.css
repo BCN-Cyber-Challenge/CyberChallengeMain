@@ -26,6 +26,8 @@ body {
     margin-bottom: 2rem;
     background-color: var(--primary-color);
     color: var(--white);
+    font-size: calc(1.375rem + 1.5vw);
+    font-weight: 500;
 }
 
 .challenge-grid {
