@@ -1,28 +1,43 @@
 :root {
+    /* #Dark Mode
     --primary-color: #2B385A;
     --secondary-color: #3D4B78;
+    --contrast-color: #73B7F1;
+    --white: #ffffff;
+    */
+
+    --primary-color: #212529;
+    --secondary-color: #212529BF;
     --contrast-color: #73B7F1;
     --white: #ffffff;
 }
 
 body {
   /*background: linear-gradient(135deg, #3D4B78, #2B385A);*/
-  background-color: var(--primary-color);
-  color: white;
+  background-color: var(--white);
+  color: var(--primary-color);
+  font-family: 'Lato', sans-serif;
 }
 
 .heading {
     text-align: center;
+    font-family: 'Raleway', sans-serif;
+    padding: 2rem 1rem;
+    margin-bottom: 2rem;
+    background-color: var(--primary-color);
+    color: var(--white);
 }
 
 .challenge-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     grid-template-rows: 1fr 1fr 1fr;
+    gap: 1em;
 }
 
 .challenge {
-    background-color: var(--secondary-color);
+    background-color: var(--primary-color);
+    color: var(--white);
     border-radius: 8px;
     text-align: center;
     padding: 2em;
